@@ -36,3 +36,8 @@
     "pointer_speed": 1.0
   }
 }
+
+
+
+systemctl status eposter-display.service --no-pager -l
+sudo journalctl -b -u eposter-display.service -n 40 --no-pager
